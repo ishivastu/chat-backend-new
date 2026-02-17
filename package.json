@@ -1,0 +1,24 @@
+{
+  "name": "typescript",
+  "module": "index.js",
+  "scripts": {
+    "dev": "bun --watch ./index.js",
+    "run": "bun ./index.js",
+    "build": "bun install"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@clerk/express": "^1.7.70",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.1",
+    "socket.io": "^4.8.3"
+  }
+}
